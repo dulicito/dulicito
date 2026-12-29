@@ -40,11 +40,8 @@ $${\color{#D9701A}\textbf{꒰ ⏔ ⏔ ⏔ ♡ ⏔ ⏔ ⏔ ꒱}}$$
 <details><summary> $${\color{#1588E8}\textbf{♡ 𝕸𝖎 𝖕𝖊𝖗𝖋𝖎𝖑 ‧₊˚}}$$ </summary>
 
 - Estudio la Licenciatura en Sistemas en la UNLP
-
 - Me encuentro realizando proyectos propios de forma freelance
-
 - Soy una persona autodidacta en todos los temas que me interesa desarrollarme 
-
 - Estudio ingles por cuenta propia 
 
 </details>
