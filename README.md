@@ -31,6 +31,7 @@ $${\color{#D9701A}\textbf{꒰ ⏔ ⏔ ⏔ ♡ ⏔ ⏔ ⏔ ꒱}}$$
 <img src="https://komarev.com/ghpvc/?username=dulicito&color=1588E8&label=⠀Ი︵𐑼⠀&base=1000" alt="Contador de visitas">
 
 <a href="https://github.com/dulicito?tab=repositories">repositorios</a>
+<a href="https://dulicito.atabook.org/?page=1">hablemos</a>
 
 </td>
 </tr>
